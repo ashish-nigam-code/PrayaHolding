@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+*.local
+.vscode/*
+!.vscode/extensions.json
+
+# Raw brand assets pulled from prayaholding.com before optimisation.
+# The optimised output in public/ is committed; this is provenance only.
+assets-src
